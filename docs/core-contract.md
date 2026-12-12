@@ -17,7 +17,7 @@ remain opaque; no decimal parser, expression evaluator or document normalizer is
 
 ## Native admission and lifetime
 
-The current dependency requires Engine and binding 1.0.3. Verify their exact signed source artifacts, then derive
+The current dependency requires Engine and binding 1.0.4. Verify their exact signed source artifacts, then derive
 the complete expected PHP/ABI/build tuple independently of the loaded runtime. Capability, corpus, extension,
 embedded-source and build identities must match. `opaque-compiled-results/1` and the plan-release API are required.
 

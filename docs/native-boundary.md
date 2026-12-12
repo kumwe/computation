@@ -1,6 +1,6 @@
 # Computation transport and native boundary
 
-Portable contracts and native adapters are implemented and require the published Engine/binding 1.0.3 pair.
+Portable contracts and native adapters are implemented and require the published Engine/binding 1.0.4 pair.
 Migration: KUMWE-MIG-2026-008 / KUMWE-CS-2026-008.
 
 This document assigns transport ownership. It does not implement or release an Engine, select an
