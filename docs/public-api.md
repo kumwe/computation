@@ -1,6 +1,6 @@
 # Public API
 
-This reference describes the Computation 0.3.3 native adapter, wire version 1. All short type names below
+This reference describes the Computation 0.3.4 native adapter, wire version 1. All short type names below
 resolve under `Kumwe\Computation\` unless they are PHP built-ins. Public properties are readonly except inherited
 PHP exception state. `Internal\Guard` is not public API. Native algorithms remain in the Engine; this package
 owns no Engine implementation or

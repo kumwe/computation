@@ -29,7 +29,7 @@ source:
   examined_dependencies:
     - php ^8.5
     - php-64bit ^8.5
-    - ext-kumwe_engine 1.0.3
+    - ext-kumwe_engine 1.0.4
     - kumwe/canonical-json 0.1.1
     - psr/container ^2.0
 target:
@@ -52,17 +52,17 @@ ownership:
   next_consumer: kumwe/extension-sdk
   public_manifests:
     - path: resources/public-api/v1.json
-      sha256: c56fc71c10bf8873bdf611fbc0f08c672666df9b5fb315e269f5c706e24a6a9f
+      sha256: 17cc484e64173b8505a10fb91523d9d4ad1caaa443f3bbb2d9b8039a77db382d
     - path: resources/capabilities/v1.json
-      sha256: 4f674158de34356fabcbf52c55cbc8fb436e320e66574f74d59ab6d9e86f03bb
+      sha256: 584baeed7052027a8b74a21ebea8f940f2e353d8ac650e0b77b29f54c46b024e
     - path: resources/service-map/v1.json
-      sha256: 0c78df81249bde363bcacf7aa14c8d1a8223692bc879f91a65f08c2112dd278d
+      sha256: 79524e4a02178212d50360699a112908ba1588e0487a4862c9165d73934d4611
     - path: resources/contract-baseline/v1.json
       sha256: e17f8ab0c321cb39f3c83d01d33087155fc5af24b20245cb3356ee01fb324eb8
     - path: resources/native-adapter.json
-      sha256: f49e1ac62ba3edcd92f9bee2760f8e054788758b1a300cb68c8da57fd39c8d28
+      sha256: 300030d5571ed24e1ba39258d99518b586eb097be4d86d625c5036270ad2ba9e
     - path: resources/native-ownership/v1.json
-      sha256: 28756daf1685eddfc2f664c0bd665d77d755029aa4e8238f50a9417efa57396f
+      sha256: 2896e321f91a4a284da842d39069c61cbf9794628b5b7e8f670d9d08926f5fa5
   intentionally_excluded:
     - Engine owns algorithms; extension owns Zend binding and native allocation.
     - Core owns runtime composition, authority, storage and provisioning.
@@ -119,7 +119,7 @@ documentation:
   integration_or_consumer: docs/integration.md
   examples:
     - examples/typed-consumer.php
-  changelog_record: CHANGELOG.md / 0.3.3
+  changelog_record: CHANGELOG.md / 0.3.4
 release_expectations:
   version_policy: Exact stable sibling pins; promote compatible published successors together.
   expected_artifact_types:
@@ -178,7 +178,7 @@ adapter/composition types. Inputs and semantic results remain opaque; the host s
 
 [Composer metadata](../composer.json) pins the native extension and canonical contract. The verified portable
 0.1.1 baseline and all 22 preserved source/corpus files remain bound by
-[baseline evidence](contract-baseline.md). The current native dependency pair is Engine and binding 1.0.3.
+[baseline evidence](contract-baseline.md). The current native dependency pair is Engine and binding 1.0.4.
 
 ## Consumer contract
 

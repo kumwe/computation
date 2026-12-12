@@ -1,6 +1,6 @@
 {
     "extension": "kumwe_engine",
-    "composer_constraint": "1.0.3",
+    "composer_constraint": "1.0.4",
     "owner": "kumwe/kumwe-engine",
     "engine_owner": "kumwe/engine",
     "wire_version": 1,
@@ -38,7 +38,7 @@
     ],
     "binding_source": {
         "repository": "kumwe/kumwe-engine",
-        "commit": "f7094b2ff313f3861962c726844a1107f27b5873"
+        "commit": "9bc8acf35effc60d3479aa0b9e6678c9d03edb22"
     },
     "release_dependencies": {
         "portable_contracts": {
@@ -68,36 +68,36 @@
         "engine": {
             "package": "kumwe/engine",
             "state": "package-released",
-            "version": "1.0.3",
-            "tag": "v1.0.3",
-            "commit": "814edeb8376c24a4226668e936b0c64141ee88fe",
-            "archive_sha256": "bb447ae8bae41e26d927627cef244c4837e7bc4a4d28ac30e8b06d2150c31a4d",
-            "release_uri": "https://github.com/kumwe/engine/releases/tag/v1.0.3",
+            "version": "1.0.4",
+            "tag": "v1.0.4",
+            "commit": "9b20f80a2ed10eb55e6cea4209d2a672cb1af213",
+            "archive_sha256": "76b305790ac31fcd0b58b283fd23c975157324a589dbea646414276229e627be",
+            "release_uri": "https://github.com/kumwe/engine/releases/tag/v1.0.4",
             "provenance": {
-                "uri": "https://github.com/kumwe/engine/releases/download/v1.0.3/build-provenance.sigstore.json",
-                "sha256": "b2bece22c373c989aa31b34f26af44fafe65b14c0501c3cfa812dc701224823e"
+                "uri": "https://github.com/kumwe/engine/releases/download/v1.0.4/build-provenance.sigstore.json",
+                "sha256": "84ec3d39c3228685c2aaf76bea4a7847815246e2c2680a7a24372a417242db5a"
             },
             "abi_frozen": true,
             "abi_major": 1,
             "abi_minor": 0,
-            "embedded_source_sha256": "bb447ae8bae41e26d927627cef244c4837e7bc4a4d28ac30e8b06d2150c31a4d"
+            "embedded_source_sha256": "76b305790ac31fcd0b58b283fd23c975157324a589dbea646414276229e627be"
         },
         "binding": {
             "package": "kumwe/kumwe-engine",
             "state": "package-released",
-            "version": "1.0.3",
-            "tag": "v1.0.3",
-            "commit": "f7094b2ff313f3861962c726844a1107f27b5873",
-            "archive_sha256": "406a2b9aeadcc5773863fda4c8ba20803ac1f0c389460a99ef0884e303ca9332",
-            "release_uri": "https://github.com/kumwe/kumwe-engine/releases/tag/v1.0.3",
+            "version": "1.0.4",
+            "tag": "v1.0.4",
+            "commit": "9bc8acf35effc60d3479aa0b9e6678c9d03edb22",
+            "archive_sha256": "da899dd0bbf2a2fb38a9d78b0f17244bbe99d4f361c48c9e058460c3070f0e07",
+            "release_uri": "https://github.com/kumwe/kumwe-engine/releases/tag/v1.0.4",
             "provenance": {
-                "uri": "https://github.com/kumwe/kumwe-engine/releases/download/v1.0.3/build-provenance.sigstore.json",
-                "sha256": "8a870f26350ce4210e81e4fff367b4386d74ffbff298e4d0f612cd17a4e0771d"
+                "uri": "https://github.com/kumwe/kumwe-engine/releases/download/v1.0.4/build-provenance.sigstore.json",
+                "sha256": "b8e46ef33b555217d5db804f47a47122c3a6e5f9644a6844e5f25008dbe03317"
             },
             "api_digest": "48c01fcc0344565375ab3ee227594a870a65e404352787688d12337e84cb5a93",
-            "extension_version": "1.0.3",
-            "embedded_engine_commit": "814edeb8376c24a4226668e936b0c64141ee88fe",
-            "embedded_source_sha256": "bb447ae8bae41e26d927627cef244c4837e7bc4a4d28ac30e8b06d2150c31a4d"
+            "extension_version": "1.0.4",
+            "embedded_engine_commit": "9b20f80a2ed10eb55e6cea4209d2a672cb1af213",
+            "embedded_source_sha256": "76b305790ac31fcd0b58b283fd23c975157324a589dbea646414276229e627be"
         }
     }
 }

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.3.4
+
+- Require PHP binding 1.0.4 and its matching Engine 1.0.4. Pin both source archives, commits
+  and publisher provenance while preserving the portable contract, API and semantic corpora.
 - Standardize package/CI/runtime badges and current Core composition documentation.
 - Replace extraction handoff instructions with the durable release record and preserve manifest/archive gates.
 
@@ -11,8 +15,6 @@
   corrected complete handoff manifest hashes. Preserve the public API, native adapters,
   semantic profiles and portable source/corpus bytes. Independent released-artifact
   verification and App adoption remain separate gates.
-
-## Unreleased
 
 ## 0.3.2
 

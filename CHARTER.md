@@ -18,7 +18,7 @@ CanonicalEncoder uses the upstream GenericV1 contract. Core retains runtime inte
 responsibilities.
 
 The extension-free 0.1.1 baseline is independently verified and preserved byte for byte.
-The native adapter requires the published Engine/binding 1.0.3 pair; see docs/contract-baseline.md.
+The native adapter requires the published Engine/binding 1.0.4 pair; see docs/contract-baseline.md.
 
 ## Exclusions
 

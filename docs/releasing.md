@@ -20,7 +20,7 @@ Computation uses SemVer; pre-1.0 adopters pin an exact verified version.
 ## Package scope and artifact qualification
 
 The independently verified extension-free Computation 0.1.1 release satisfies the portable prerequisite.
-This package preserves the baseline source boundary and pins the published Engine/binding 1.0.3 pair.
+This package preserves the baseline source boundary and pins the published Engine/binding 1.0.4 pair.
 [Baseline evidence and release order](contract-baseline.md) records exact observed identities. A native source
 candidate or a successful publication alone cannot substitute for those independent adoption prerequisites.
 

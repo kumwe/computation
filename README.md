@@ -15,11 +15,11 @@ and composition.
 Provision the exact supported PHP extension before installing the Composer package:
 
 ```sh
-pie install kumwe/kumwe-engine:1.0.3
-composer require kumwe/computation:0.3.3
+pie install kumwe/kumwe-engine:1.0.4
+composer require kumwe/computation:0.3.4
 ```
 
-Runtime requirements are 64-bit PHP 8.5, `ext-kumwe_engine` **1.0.3**, `kumwe/canonical-json` **0.1.1** and
+Runtime requirements are 64-bit PHP 8.5, `ext-kumwe_engine` **1.0.4**, `kumwe/canonical-json` **0.1.1** and
 PSR Container 2.x. The PHP binding supports PHP 8.5 NTS and ZTS on Linux x86_64. PIE installation and build
 toolchain provisioning belong to the host deployment process; requests and Composer scripts do not install
 native modules. [Composer metadata][requirements] is the authoritative dependency declaration.
@@ -37,7 +37,7 @@ The [public API](docs/public-api.md), [native boundary](docs/native-boundary.md)
 
 ## Package and release status
 
-[Computation 0.3.3][release] is published and requires the exact Engine/PHP binding 1.0.3 release pair. Native
+[Computation 0.3.4][release] requires the exact Engine/PHP binding 1.0.4 release pair. Native
 admission verifies both source archives and publisher provenance, then checks the independently derived complete
 host build tuple. The portable 0.1.1 baseline remains independently verified and byte-preserved; its
 [compatibility evidence](docs/contract-baseline.md) remains part of the package contract.
@@ -68,4 +68,4 @@ database, transactions, deployment and recovery. See [test ownership](docs/test-
 [php-badge]: https://img.shields.io/badge/PHP-8.5%2064--bit-777BB4
 [requirements]: composer.json
 [license-badge]: https://img.shields.io/github/license/kumwe/computation
-[release]: https://github.com/kumwe/computation/releases/tag/v0.3.3
+[release]: https://github.com/kumwe/computation/releases/tag/v0.3.4
